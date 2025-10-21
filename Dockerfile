@@ -10,7 +10,7 @@ RUN apt-get update && apt-get install -y \
 # Set default environment vars (override when running if needed)
 ENV POSTGRES_USER=admin
 ENV POSTGRES_PASSWORD=admin123
-ENV POSTGRES_DB=mydb
+ENV POSTGRES_DB=zumdb
 
 
 
